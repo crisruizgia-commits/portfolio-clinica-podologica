@@ -10,8 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   body { font-family: 'Inter', sans-serif; }
-  .gradient-text { background: linear-gradient(90deg,#0ea5e9,#22d3ee); -webkit-background-clip:text; background-clip:text; color:transparent; }
-  .hero-bg { background: linear-gradient(rgba(15,23,42,.72),rgba(15,23,42,.72)), url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1600&auto=format&fit=crop'); background-size:cover; background-position:center; }
+  .gradient-text { background: linear-gradient(90deg,#38bdf8,#5eead4,#34d399); -webkit-background-clip:text; background-clip:text; color:transparent; }
 </style>
 </head>
 <body class="bg-white text-slate-800">
@@ -46,23 +45,30 @@
 </header>
 
 <!-- Hero -->
-<section class="hero-bg text-white">
-  <div class="max-w-5xl mx-auto px-4 py-24 sm:py-32 text-center">
-    <span class="inline-block bg-white/10 border border-white/20 rounded-full px-4 py-1 text-sm mb-6">🏅 Clínica de Podología de Referencia en Antequera</span>
-    <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight mb-6">
+<section id="inicio" class="relative bg-slate-900 text-white overflow-hidden py-16 lg:py-24 group">
+  <div class="absolute inset-0 z-0">
+    <img src="https://vibe.filesafe.space/1797015582164881239/assets/d7917dd0-21c4-42e3-b4b8-f070e2c90977.png" alt="Clínica Podológica Avanza en Antequera" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+    <div class="absolute inset-0 bg-gradient-to-br from-slate-900/85 via-slate-900/75 to-sky-950/80 transition-opacity duration-700"></div>
+  </div>
+  <div class="absolute -top-40 -right-40 w-96 h-96 bg-sky-500/20 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-teal-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+  <div class="max-w-5xl mx-auto px-4 relative z-10 text-center">
+    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-400/20 text-sky-300 text-xs sm:text-sm font-medium mb-6">🏅 Clínica de Podología de Referencia en Antequera</span>
+    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight mb-6">
       Cirugía Podológica Avanzada y <span class="gradient-text">Salud Integral del Pie</span>
     </h1>
-    <p class="text-slate-200 text-base sm:text-lg max-w-2xl mx-auto mb-10">
+    <p class="text-slate-200 text-base sm:text-lg max-w-2xl mx-auto mb-10 leading-relaxed">
       Especialistas dedicados exclusivamente al estudio, diagnóstico ecográfico y tratamiento definitivo de las patologías del pie en Antequera. Mínima incisión, rápida recuperación y atención médica personalizada.
     </p>
     <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-      <a href="#contacto" class="bg-sky-500 hover:bg-sky-600 transition text-white font-semibold px-7 py-3.5 rounded-full">📅 Solicitar Cita Previa</a>
-      <a href="tel:952000000" class="bg-white/10 hover:bg-white/20 border border-white/30 transition font-semibold px-7 py-3.5 rounded-full">📞 Llamar: 952 00 00 00</a>
+      <a href="#contacto" class="bg-gradient-to-r from-sky-500 to-teal-600 hover:from-sky-600 hover:to-teal-700 transition text-white font-semibold px-7 py-3.5 rounded-xl shadow-lg shadow-sky-500/25">📅 Solicitar Cita Previa</a>
+      <a href="tel:952000000" class="border border-slate-700 hover:bg-slate-800 text-slate-100 transition font-semibold px-7 py-3.5 rounded-xl">📞 Llamar: 952 00 00 00</a>
     </div>
-    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-16 text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-3"><span class="text-emerald-400">✓</span><div><p class="font-semibold">Quirófano Propio</p><p class="text-xs text-slate-300">Equipamiento moderno</p></div></div>
-      <div class="flex items-center gap-3"><span class="text-emerald-400">✓</span><div><p class="font-semibold">Ecografía Avanzada</p><p class="text-xs text-slate-300">Diagnóstico en directo</p></div></div>
-      <div class="flex items-center gap-3"><span class="text-emerald-400">✓</span><div><p class="font-semibold">Radiología Digital</p><p class="text-xs text-slate-300">Máxima precisión</p></div></div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-16 pt-8 border-t border-slate-800/80 text-left max-w-3xl mx-auto">
+      <div class="flex items-start gap-2.5"><span class="text-teal-400 mt-0.5">✓</span><div><p class="text-xs font-bold text-slate-200">Quirófano Propio</p><p class="text-[11px] text-slate-400">Equipamiento moderno</p></div></div>
+      <div class="flex items-start gap-2.5"><span class="text-teal-400 mt-0.5">✓</span><div><p class="text-xs font-bold text-slate-200">Ecografía Avanzada</p><p class="text-[11px] text-slate-400">Diagnóstico en directo</p></div></div>
+      <div class="flex items-start gap-2.5"><span class="text-teal-400 mt-0.5">✓</span><div><p class="text-xs font-bold text-slate-200">Radiología Digital</p><p class="text-[11px] text-slate-400">Máxima precisión</p></div></div>
     </div>
   </div>
 </section>
@@ -100,22 +106,22 @@
       <p class="text-slate-500 max-w-2xl mx-auto">Atención clínica integral desde el cuidado quiropódico preventivo hasta las intervenciones quirúrgicas avanzadas.</p>
     </div>
     <div class="grid sm:grid-cols-2 gap-6">
-      <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+      <div class="bg-slate-50/70 border border-slate-200/80 hover:border-sky-300 hover:shadow-xl transition-all duration-300 rounded-2xl p-6">
         <span class="inline-block bg-sky-50 text-sky-600 text-xs font-medium rounded-full px-3 py-1 mb-3">Especialidad Principal</span>
         <h3 class="font-bold text-lg mb-2">Cirugía Podológica Avanzada</h3>
         <p class="text-slate-500 text-sm mb-4">Cirugía mínimamente invasiva (MIS) con microincisiones para una recuperación rápida y sin dolor prolongado.</p>
       </div>
-      <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+      <div class="bg-slate-50/70 border border-slate-200/80 hover:border-sky-300 hover:shadow-xl transition-all duration-300 rounded-2xl p-6">
         <span class="inline-block bg-cyan-50 text-cyan-600 text-xs font-medium rounded-full px-3 py-1 mb-3">Alta Tecnología</span>
         <h3 class="font-bold text-lg mb-2">Estudio Biomecánico de la Pisada</h3>
         <p class="text-slate-500 text-sm mb-4">Análisis digital avanzado de la marcha mediante plataforma de presiones y escáner 3D para prevenir lesiones.</p>
       </div>
-      <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+      <div class="bg-slate-50/70 border border-slate-200/80 hover:border-sky-300 hover:shadow-xl transition-all duration-300 rounded-2xl p-6">
         <span class="inline-block bg-sky-50 text-sky-600 text-xs font-medium rounded-full px-3 py-1 mb-3">Láser &amp; Dermopodología</span>
         <h3 class="font-bold text-lg mb-2">Hongos y Papilomas (Verrugas)</h3>
         <p class="text-slate-500 text-sm mb-4">Diagnóstico preciso e intervención eficaz para eliminar infecciones fúngicas y papilomas virales.</p>
       </div>
-      <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+      <div class="bg-slate-50/70 border border-slate-200/80 hover:border-sky-300 hover:shadow-xl transition-all duration-300 rounded-2xl p-6">
         <span class="inline-block bg-cyan-50 text-cyan-600 text-xs font-medium rounded-full px-3 py-1 mb-3">Para Toda la Familia</span>
         <h3 class="font-bold text-lg mb-2">Podología Deportiva e Infantil</h3>
         <p class="text-slate-500 text-sm mb-4">Atención especializada para mejorar el rendimiento de deportistas y corregir la pisada en edad de desarrollo.</p>
@@ -125,19 +131,28 @@
 </section>
 
 <!-- Surgery section -->
-<section class="bg-slate-900 text-white py-20">
-  <div class="max-w-5xl mx-auto px-4">
-    <span class="inline-block bg-sky-500/10 text-sky-300 border border-sky-500/20 rounded-full px-4 py-1 text-sm mb-4">Especialización Quirúrgica</span>
-    <h2 class="text-2xl sm:text-3xl font-extrabold mb-6 max-w-2xl">Cirugía Podológica en Antequera con Quirófano Equipado</h2>
-    <p class="text-slate-300 max-w-2xl mb-8">Nos dedicamos a la corrección de deformidades estructurales del pie mediante anestesia local y técnicas avanzadas. Poseemos sala de cirugía adaptada para garantizar el máximo confort y estándares sanitarios de asepsia.</p>
-    <div class="space-y-3 mb-8 max-w-2xl">
-      <div class="bg-white/5 border border-white/10 rounded-xl p-4"><p class="font-semibold">Juanetes y Hallux Valgus</p><p class="text-slate-400 text-sm">Corrección alineada del primer metatarsiano sin dolor prolongado y con deambulación inmediata postoperatoria.</p></div>
-      <div class="bg-white/5 border border-white/10 rounded-xl p-4"><p class="font-semibold">Dedos en Garra, Martillo y Mazo</p><p class="text-slate-400 text-sm">Eliminación del roce doloroso con el calzado y recuperación de la forma anatómica natural.</p></div>
-      <div class="bg-white/5 border border-white/10 rounded-xl p-4"><p class="font-semibold">Espolón Calcáneo y Fascitis Plantar</p><p class="text-slate-400 text-sm">Procedimientos liberadores para casos rebeldes al tratamiento conservador.</p></div>
-    </div>
-    <div class="flex flex-col sm:flex-row gap-4">
-      <a href="#contacto" class="bg-sky-500 hover:bg-sky-600 transition text-white font-semibold px-6 py-3 rounded-full text-center">Solicitar Valoración Quirúrgica</a>
-      <a href="tel:952000000" class="text-slate-200 font-medium flex items-center justify-center gap-2">📞 Consulta directa: 952 00 00 00</a>
+<section id="cirugia" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 space-y-6">
+        <span class="inline-block bg-sky-500/20 text-sky-300 border-sky-400/30 font-semibold rounded-full px-3 py-1 text-xs">Especialización Quirúrgica</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight">Cirugía Podológica en Antequera con Quirófano Equipado</h2>
+        <p class="text-slate-300 leading-relaxed">Nos dedicamos a la corrección de deformidades estructurales del pie mediante anestesia local y técnicas avanzadas. Poseemos sala de cirugía adaptada para garantizar el máximo confort y estándares sanitarios de asepsia.</p>
+        <div class="space-y-4 pt-2">
+          <div class="p-4 bg-slate-800/80 rounded-xl border border-slate-700 flex items-start gap-3"><span class="text-sky-400 shrink-0 mt-1">🛡️</span><div><h4 class="font-bold text-white text-sm">Juanetes y Hallux Valgus</h4><p class="text-xs text-slate-300 mt-0.5">Corrección alineada del primer metatarsiano sin dolor prolongado y con deambulación inmediata postoperatoria.</p></div></div>
+          <div class="p-4 bg-slate-800/80 rounded-xl border border-slate-700 flex items-start gap-3"><span class="text-sky-400 shrink-0 mt-1">🛡️</span><div><h4 class="font-bold text-white text-sm">Dedos en Garra, Martillo y Mazo</h4><p class="text-xs text-slate-300 mt-0.5">Eliminación del roce doloroso con el calzado y recuperación de la forma anatómica natural.</p></div></div>
+          <div class="p-4 bg-slate-800/80 rounded-xl border border-slate-700 flex items-start gap-3"><span class="text-emerald-400 shrink-0 mt-1">🛡️</span><div><h4 class="font-bold text-white text-sm">Espolón Calcáneo y Fascitis Plantar</h4><p class="text-xs text-slate-300 mt-0.5">Procedimientos liberadores para casos rebeldes al tratamiento conservador.</p></div></div>
+        </div>
+        <div class="pt-4 flex flex-wrap items-center gap-4">
+          <a href="#contacto"><button class="bg-sky-500 hover:bg-sky-600 text-white font-semibold h-11 px-6 rounded-xl">Solicitar Valoración Quirúrgica</button></a>
+          <a href="tel:952000000" class="text-sm text-slate-300 hover:text-white flex items-center gap-2">📞 Consulta directa: 952 00 00 00</a>
+        </div>
+      </div>
+      <div class="lg:col-span-6 space-y-4">
+        <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-700 group">
+          <img src="https://vibe.filesafe.space/1797015582164881239/assets/ac37a1fc-75d2-47e7-a1a3-129e7ad96892.png" alt="Gabinete y sala quirúrgica de la Clínica Podológica Avanza" class="w-full h-80 sm:h-96 object-cover group-hover:scale-105 transition-transform duration-500">
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -147,18 +162,18 @@
   <span class="inline-block bg-sky-50 text-sky-600 rounded-full px-4 py-1 text-sm font-medium mb-4">Nuestra Clínica</span>
   <h2 class="text-2xl sm:text-3xl font-extrabold mb-4">Tecnología e Instalaciones en Antequera</h2>
   <p class="text-slate-500 max-w-2xl mx-auto mb-12">Espacio diseñado para tu comodidad y seguridad sanitaria con salas de diagnóstico y tratamiento avanzado.</p>
-  <div class="grid sm:grid-cols-3 gap-6 text-left">
-    <div class="rounded-2xl overflow-hidden border border-slate-100 shadow-sm">
-      <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=800&auto=format&fit=crop" class="w-full h-44 object-cover" alt="Instalaciones de la clínica">
-      <div class="p-5"><h3 class="font-bold mb-1">Clínica Podológica Avanza Antequera</h3><p class="text-sm text-slate-500">Instalaciones sanitarias en Avenida Principal, nº 1, Antequera (Málaga).</p></div>
+  <div class="grid sm:grid-cols-3 gap-8 text-left">
+    <div class="bg-white border border-slate-200 overflow-hidden rounded-2xl shadow-sm hover:shadow-md transition-all">
+      <div class="h-56 overflow-hidden"><img src="https://vibe.filesafe.space/1797015582164881239/assets/d265c830-2836-44a9-8e94-811be6c8ea1b.png" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" alt="Clínica Podológica Avanza Antequera"></div>
+      <div class="p-6"><h3 class="font-bold text-slate-900 mb-1">Clínica Podológica Avanza Antequera</h3><p class="text-sm text-slate-600">Instalaciones sanitarias en Avenida Principal, 1, Antequera (Málaga).</p></div>
     </div>
-    <div class="rounded-2xl overflow-hidden border border-slate-100 shadow-sm">
-      <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=800&auto=format&fit=crop" class="w-full h-44 object-cover" alt="Estudio biomecánico">
-      <div class="p-5"><h3 class="font-bold mb-1">Estudio Biomecánico y Plataforma 3D</h3><p class="text-sm text-slate-500">Análisis dinámico del pie para un diagnóstico exacto y plantillas hechas a medida.</p></div>
+    <div class="bg-white border border-slate-200 overflow-hidden rounded-2xl shadow-sm hover:shadow-md transition-all">
+      <div class="h-56 overflow-hidden"><img src="https://vibe.filesafe.space/1797015582164881239/assets/b8504e60-5e82-4ec1-80df-3472e5061de9.png" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" alt="Estudio biomecánico y plataforma 3D"></div>
+      <div class="p-6"><h3 class="font-bold text-slate-900 mb-1">Estudio Biomecánico y Plataforma 3D</h3><p class="text-sm text-slate-600">Análisis dinámico del pie para un diagnóstico exacto y plantillas hechas a medida.</p></div>
     </div>
-    <div class="rounded-2xl overflow-hidden border border-slate-100 shadow-sm">
-      <img src="https://images.unsplash.com/photo-1551190822-a9333d879b1f?q=80&w=800&auto=format&fit=crop" class="w-full h-44 object-cover" alt="Atención quirúrgica">
-      <div class="p-5"><h3 class="font-bold mb-1">Atención Quirúrgica y Diagnóstico</h3><p class="text-sm text-slate-500">Ecografía de alta frecuencia y radiología digital para valoración clínica inmediata.</p></div>
+    <div class="bg-white border border-slate-200 overflow-hidden rounded-2xl shadow-sm hover:shadow-md transition-all">
+      <div class="h-56 overflow-hidden"><img src="https://vibe.filesafe.space/1797015582164881239/assets/592a9799-415c-4557-9c3d-b7f89495af17.png" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" alt="Atención quirúrgica y diagnóstico"></div>
+      <div class="p-6"><h3 class="font-bold text-slate-900 mb-1">Atención Quirúrgica y Diagnóstico</h3><p class="text-sm text-slate-600">Ecografía de alta frecuencia y radiología digital para valoración clínica inmediata.</p></div>
     </div>
   </div>
 </section>
@@ -166,11 +181,11 @@
 <!-- Doctor profile -->
 <section class="bg-slate-50 py-20">
   <div class="max-w-5xl mx-auto px-4 grid sm:grid-cols-2 gap-10 items-center">
-    <div class="rounded-2xl overflow-hidden shadow-md">
-      <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=800&auto=format&fit=crop" class="w-full h-80 object-cover" alt="Doctor de la clínica">
-      <div class="bg-slate-900 text-white text-center py-3">
-        <p class="font-bold">Dr. Nombre Apellido</p>
-        <p class="text-xs text-sky-300">Graduado en Podología</p>
+    <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-200 max-w-xs mx-auto">
+      <img src="https://vibe.filesafe.space/1797015582164881239/assets/32acf7e4-4a6f-46c5-b2b4-0f0b20ba0672.png" class="w-full h-auto object-cover object-top" alt="Dr. Nombre Apellido – Graduado en Podología en Antequera">
+      <div class="p-4 bg-slate-900 text-white text-center">
+        <p class="font-bold text-lg">Dr. Nombre Apellido</p>
+        <p class="text-xs text-sky-400 font-medium mt-0.5">Graduado en Podología</p>
       </div>
     </div>
     <div>
